@@ -7,10 +7,11 @@ Daily results, one line per study block: [LOG.md](LOG.md).
 | Folder | What goes there |
 |---|---|
 | [`leetcode/`](leetcode/) | Problem notes and the [tracker](leetcode/tracker.md) |
-| [`networking/`](networking/) | CCNA review, labs (Packet Tracer, GNS3/Containerlab), roadmap gaps |
+| [`networking/`](networking/) | Network automation (Netmiko, Ansible), roadmap gaps |
+| [`cloud/`](cloud/) | AWS cert prep (Cloud Practitioner, AI Practitioner), Capstone 1 |
 | [`security/`](security/) | TryHackMe, Hack The Box, OverTheWire notes |
 | [`system-design/`](system-design/) | Book notes and design write-ups |
-| [`ai/`](ai/) | LLM/API experiments and notes |
+| [`ai/`](ai/) | Hugging Face Agents course, LLM/API experiments, RAG/agent app |
 
 ## Weekly reviews
 
