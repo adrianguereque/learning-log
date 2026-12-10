@@ -2,6 +2,8 @@
 
 Personal log of what I'm studying and practicing.
 
+Daily results, one line per study block: [LOG.md](LOG.md).
+
 | Folder | What goes there |
 |---|---|
 | [`leetcode/`](leetcode/) | Problem notes and the [tracker](leetcode/tracker.md) |
