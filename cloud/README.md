@@ -1,6 +1,7 @@
 # Cloud
 
 AWS certification prep and Capstone 1.
+https://skillbuilder.aws/training-activity
 
 ## Certifications
 
